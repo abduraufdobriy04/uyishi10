@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loyiha Texnik Hujjati - IshBor Portali</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+        body {
+            font-family: 'Times New Roman', Times, serif; /* Rasmiy hujjat stili */
+            line-height: 1.6;
+            color: #333;
+            max-width: 210mm; /* A4 kengligi */
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+        }
+
+        h1 {
+            text-align: center;
+            text-transform: uppercase;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-top: 50px;
+        }
+
+        h2 {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-left: 5px solid #2c3e50;
+            margin-top: 30px;
+            color: #2c3e50;
+        }
+
+        h3 {
+            color: #2980b9;
+            margin-top: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+
+        .toc {
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin: 30px 0;
+        }
+
+        .toc h3 {
+            margin-top: 0;
+            color: #333;
+            text-align: center;
+        }
+
+        .toc ul {
+            list-style-type: none;
+        }
+
+        .toc li {
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .page-break {
+            page-break-before: always;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            margin-top: 50px;
+            color: #777;
+            border-top: 1px solid #ddd;
+            padding-top: 10px;
+        }
+
+        /* Pechat paytida ko'rinadigan stillar */
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+            }
+            .no-print {
+                display: none;
+            }
+            a {
+                text-decoration: none;
+                color: black;
+            }
+        }
+
+        .print-btn {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            padding: 10px;
+            background-color: #27ae60;
+            color: white;
+            text-align: center;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <button class="print-btn no-print" onclick="window.print()">📄 PDF qilib yuklash</button>
+
+    <div style="text-align: center; padding-top: 100px;">
+        <h2>TEXNIK HUJJAT</h2>
+        <h1>ISH E'LONLARI PORTALI<br>(JOB BOARD PLATFORM)</h1>
+        <p><strong>Loyiha turi:</strong> Web Application</p>
+        <p><strong>Holati:</strong> Loyiha strukturasi va sahifalar tavsifi</p>
+        <br><br><br>
+        <p>2024</p>
+    </div>
+
+    <div class="page-break"></div>
+
+    <div class="toc">
+        <h3>MUNDARIJA</h3>
+        <ul>
+            <li>I. Kirish va Umumiy Sahifalar (1-6 betlar)</li>
+            <li>II. Autentifikatsiya Tizimi (7-10 betlar)</li>
+            <li>III. Nomzod (Ish qidiruvchi) Paneli (11-16 betlar)</li>
+            <li>IV. Ish Beruvchi (Kompaniya) Paneli (17-22 betlar)</li>
+            <li>V. Admin va Tizim Boshqaruvi (23-30 betlar)</li>
+        </ul>
+    </div>
+
+    <h2>I. KIRISH VA UMUMIY SAHIFALAR</h2>
+
+    <h3>1-bet: Bosh Sahifa (Home Page)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Saytning asosiy yuzi va kirish qismi.</li>
+        <li><strong>Ishlash prinsipi:</strong> Foydalanuvchini qidiruv tizimi (Search bar) kutib oladi. "So'nggi vakansiyalar", "Top kompaniyalar" va "Ommabop kategoriyalar" bloklari dinamik tarzda bazadan yuklanadi.</li>
+    </ul>
+
+    <h3>2-bet: Vakansiyalar Qidiruvi (Job Search Results)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Barcha e'lonlar ro'yxatini ko'rsatish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Filtrlar (shahar, maosh, ish turi) orqali so'rov yuboriladi va mos keluvchi e'lonlar kartochka ko'rinishida chiqadi.</li>
+    </ul>
+
+    <h3>3-bet: Vakansiya Batafsil (Job Details)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Konkret bir ish haqida to'liq ma'lumot berish.</li>
+        <li><strong>Ishlash prinsipi:</strong> E'lon ID si bo'yicha ma'lumot ochiladi. "Ariza topshirish" (Apply) tugmasi shu yerda joylashgan bo'ladi.</li>
+    </ul>
+
+    <h3>4-bet: Haqimizda (About Us)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Loyiha missiyasini tushuntirish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Statik sahifa, loyiha jamoasi va maqsadlari haqida matn va rasmlar joylashadi.</li>
+    </ul>
+
+    <h3>5-bet: Aloqa (Contact)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Admin bilan bog'lanish imkoniyati.</li>
+        <li><strong>Ishlash prinsipi:</strong> Foydalanuvchi ism, email va xabar qoldiradi. Xabar admin panelga yoki emailga yuboriladi.</li>
+    </ul>
+
+    <h3>6-bet: FAQ (Tez-tez beriladigan savollar)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Foydalanuvchilar uchun qo'llanma.</li>
+        <li><strong>Ishlash prinsipi:</strong> Akkordeon (ochilib-yopiladigan) menyu shaklida savol-javoblar ro'yxati.</li>
+    </ul>
+
+    <div class="page-break"></div>
+
+    <h2>II. AUTENTIFIKATSIYA TIZIMI</h2>
+
+    <h3>7-bet: Tizimga kirish (Login)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Mavjud akkauntga kirish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Email va parolni tekshiradi. Agar to'g'ri bo'lsa, foydalanuvchi roliga qarab (Nomzod yoki Ish beruvchi) tegishli kabinetga yo'naltiradi.</li>
+    </ul>
+
+    <h3>8-bet: Ro'yxatdan o'tish - Nomzod (Sign Up - Seeker)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Ish qidiruvchi uchun profil ochish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Ism, familiya, email va parolni bazaga yozadi. Tizimdagi roli: "candidate".</li>
+    </ul>
+
+    <h3>9-bet: Ro'yxatdan o'tish - Ish beruvchi (Sign Up - Employer)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Kompaniya uchun profil ochish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Kompaniya nomi, STIR (INN) va mas'ul shaxs ma'lumotlarini kiritadi. Tizimdagi roli: "employer".</li>
+    </ul>
+
+    <h3>10-bet: Parolni tiklash (Forgot Password)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Unutilgan parolni yangilash.</li>
+        <li><strong>Ishlash prinsipi:</strong> Emailga tasdiqlash kodi yoki havola yuboriladi. Kod to'g'ri bo'lsa, yangi parol o'rnatishga ruxsat beradi.</li>
+    </ul>
+
+    <div class="page-break"></div>
+
+    <h2>III. NOMZOD (ISH QIDIRUVCHI) PANELI</h2>
+
+    <h3>11-bet: Nomzod Dashboardi (Candidate Dashboard)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Umumiy statistika va holat.</li>
+        <li><strong>Ishlash prinsipi:</strong> Qancha ishga topshirgani, qancha ko'rilgani va saqlangan e'lonlar sonini ko'rsatadi.</li>
+    </ul>
+
+    <h3>12-bet: Mening Profilim / CV (My Resume)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Rezyume tahrirlash.</li>
+        <li><strong>Ishlash prinsipi:</strong> Rasm yuklash, ta'lim, ish tajribasi va ko'nikmalarni (skills) kiritib, chiroyli CV shakllantiradi.</li>
+    </ul>
+
+    <h3>13-bet: Mening Arizalarim (My Applications)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Topshirilgan ishlar statusini kuzatish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Jadval shaklida: "Kompaniya nomi", "Lavozim", "Status" (Ko'rildi / Rad etildi / Suhbatga chaqirildi).</li>
+    </ul>
+
+    <h3>14-bet: Saqlangan E'lonlar (Saved Jobs)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Tanlangan e'lonlarni saqlash.</li>
+        <li><strong>Ishlash prinsipi:</strong> Foydalanuvchi "yurakcha" bosgan e'lonlar shu yerda saqlanadi.</li>
+    </ul>
+
+    <h3>15-bet: Bildirishnomalar (Notifications)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Muhim xabarlarni ko'rsatish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Agar kompaniya arizani ko'rsa yoki taklif yuborsa, bu yerda xabar chiqadi.</li>
+    </ul>
+
+    <h3>16-bet: Sozlamalar - Nomzod (Settings)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Shaxsiy xavfsizlik va ma'lumotlar.</li>
+        <li><strong>Ishlash prinsipi:</strong> Parolni o'zgartirish, emailni yangilash yoki profilni o'chirish funksiyalari.</li>
+    </ul>
+
+    <div class="page-break"></div>
+
+    <h2>IV. ISH BERUVCHI (KOMPANIYA) PANELI</h2>
+
+    <h3>17-bet: Kompaniya Dashboardi</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Boshqaruv paneli.</li>
+        <li><strong>Ishlash prinsipi:</strong> Faol e'lonlar soni, kelib tushgan jami arizalar va bugungi ko'rishlar soni grafikda chiqadi.</li>
+    </ul>
+
+    <h3>18-bet: Yangi E'lon Joylash (Post a Job)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Vakansiya yaratish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Katta forma: Lavozim nomi, talablar, maosh, shahar kiritiladi va "E'lon qilish" bosilganda bazaga yoziladi.</li>
+    </ul>
+
+    <h3>19-bet: Mening E'lonlarim (My Jobs)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> E'lonlarni boshqarish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Kompaniyaning barcha e'lonlari ro'yxati. Ularni tahrirlash (Edit), o'chirish (Delete) yoki vaqtincha yopish mumkin.</li>
+    </ul>
+
+    <h3>20-bet: Kelib tushgan Arizalar (Applicants)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Nomzodlarni saralash.</li>
+        <li><strong>Ishlash prinsipi:</strong> Vakansiyalar bo'yicha kelgan CVlar ro'yxati. HR menejer shu yerdan nomzodga "Qabul" yoki "Rad" javobini beradi.</li>
+    </ul>
+
+    <h3>21-bet: Nomzod Profilini Ko'rish (Candidate View)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> CVni o'qish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Ish beruvchi nomzodning to'liq ma'lumotlarini, telefon raqamini ko'radi va PDF qilib yuklab olishi mumkin.</li>
+    </ul>
+
+    <h3>22-bet: Kompaniya Profili (Company Profile)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Brending.</li>
+        <li><strong>Ishlash prinsipi:</strong> Kompaniya logotipi, sayti, manzili va "Biz haqimizda" matni tahrirlanadi.</li>
+    </ul>
+
+    <div class="page-break"></div>
+
+    <h2>V. ADMIN VA TIZIM SAHIFALARI</h2>
+
+    <h3>23-bet: Super Admin Dashboard</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Butun sayt statistikasi.</li>
+        <li><strong>Ishlash prinsipi:</strong> Jami foydalanuvchilar, jami e'lonlar, server holati va oxirgi faolliklar ko'rinadi.</li>
+    </ul>
+
+    <h3>24-bet: Foydalanuvchilar Boshqaruvi (Users Management)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Userlarni nazorat qilish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Admin istalgan foydalanuvchini bloklashi (ban) yoki ma'lumotlarini tahrirlashi mumkin.</li>
+    </ul>
+
+    <h3>25-bet: E'lonlar Moderatsiyasi (Job Moderation)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Spamni oldini olish.</li>
+        <li><strong>Ishlash prinsipi:</strong> Yangi qo'shilgan e'lonlar avval "Kutilmoqda" statusida bo'ladi. Admin "Tasdiqlash" tugmasini bossagina saytga chiqadi.</li>
+    </ul>
+
+    <h3>26-bet: Kategoriyalar Boshqaruvi (Categories)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Yo'nalishlarni sozlash.</li>
+        <li><strong>Ishlash prinsipi:</strong> "IT", "Marketing", "Sotuv" kabi bo'limlarni qo'shish yoki nomini o'zgartirish.</li>
+    </ul>
+
+    <h3>27-bet: Blog / Yangiliklar (Blog List)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Foydali maqolalar ro'yxati.</li>
+        <li><strong>Ishlash prinsipi:</strong> Admin tomonidan yozilgan karera haqidagi maqolalar ro'yxati.</li>
+    </ul>
+
+    <h3>28-bet: Reklama va Bannerlar (Ads Manager)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Monetizatsiya.</li>
+        <li><strong>Ishlash prinsipi:</strong> Bosh sahifadagi yoki e'lonlar orasidagi reklama bannerlarini yuklash va boshqarish joyi.</li>
+    </ul>
+
+    <h3>29-bet: Foydalanish Shartlari (Terms of Service)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Yuridik hujjat.</li>
+        <li><strong>Ishlash prinsipi:</strong> Saytdan foydalanish qoidalari yozilgan uzun matnli statik sahifa.</li>
+    </ul>
+
+    <h3>30-bet: 404 Xatolik Sahifasi (Error 404)</h3>
+    <ul>
+        <li><strong>Vazifasi:</strong> Xato manzil kiritilganda ko'rinadigan sahifa.</li>
+        <li><strong>Ishlash prinsipi:</strong> Agar foydalanuvchi mavjud bo'lmagan linkka kirsa, "Sahifa topilmadi" degan xabar chiqadi.</li>
+    </ul>
+
+    <div class="footer">
+        &copy; 2024 Barcha huquqlar himoyalangan. Ushbu hujjat ta'lim maqsadida yaratilgan.
+    </div>
+
+</body>
+</html>
